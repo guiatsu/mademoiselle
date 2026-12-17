@@ -20,7 +20,7 @@ export function Catalog() {
   return (
     <section
       id="catalogo"
-      className="border-t border-border/70 bg-background py-section-standard"
+      className="border-t border-border/70 bg-surface py-section-standard"
     >
       <div className="mx-auto max-w-site px-6">
         <div className="max-w-2xl">
@@ -35,15 +35,15 @@ export function Catalog() {
 
         <div className="mt-14">
           {TREATMENTS.map((treatment, index) => {
-            const comparisonImage = TREATMENTS[(index + 1) % TREATMENTS.length];
+            const reversed = index % 2 === 1;
 
             return (
               <article
                 key={treatment.name}
-                className="grid gap-8 border-t border-border py-10 first:border-t-0 first:pt-0 lg:grid-cols-[minmax(0,0.8fr)_minmax(31rem,1.2fr)] lg:items-center lg:gap-16"
+                className="grid gap-8 border-t border-border py-10 first:border-t-0 first:pt-0 lg:grid-cols-2 lg:items-center lg:gap-16 lg:py-14"
               >
-                <div>
-                  <h3 className="font-display text-3xl font-light text-foreground">
+                <div className={reversed ? "lg:order-2" : "lg:order-1"}>
+                  <h3 className="max-w-lg font-display text-3xl leading-tight font-light text-foreground sm:text-4xl">
                     {treatment.name}
                   </h3>
                   <p className="mt-5 max-w-xl text-[0.95rem] leading-relaxed text-muted-foreground">
@@ -54,40 +54,26 @@ export function Catalog() {
                   </p>
                   <a
                     href="#contato"
-                    className="mt-7 inline-flex min-h-11 items-center text-[0.72rem] tracking-[0.14em] text-champagne uppercase transition-opacity duration-200 hover:opacity-70"
+                    className="mt-7 inline-flex min-h-11 items-center border-b border-champagne/70 pb-1 text-[0.72rem] tracking-[0.14em] text-foreground uppercase transition-colors duration-200 hover:text-taupe-deep"
                   >
                     Conversar sobre este cuidado
                   </a>
                 </div>
 
-                <figure>
-                  <div className="grid grid-cols-2 overflow-hidden rounded-4xl border border-border bg-surface">
-                    <div className="relative aspect-[4/3] overflow-hidden border-r border-border">
-                      <Image
-                        src={treatment.image}
-                        alt={`Imagem ilustrativa para ${treatment.name}`}
-                        sizes="(min-width: 1024px) 340px, 44vw"
-                        className="h-full w-full object-cover"
-                      />
-                      <span className="absolute top-4 left-4 rounded-sm bg-background/90 px-3 py-1.5 text-[0.65rem] tracking-[0.12em] text-foreground uppercase">
-                        Antes
-                      </span>
-                    </div>
-                    <div className="relative aspect-[4/3] overflow-hidden">
-                      <Image
-                        src={comparisonImage.image}
-                        alt={`Imagem ilustrativa para ${comparisonImage.name}`}
-                        sizes="(min-width: 1024px) 340px, 44vw"
-                        className="h-full w-full object-cover"
-                      />
-                      <span className="absolute top-4 left-4 rounded-sm bg-background/90 px-3 py-1.5 text-[0.65rem] tracking-[0.12em] text-foreground uppercase">
-                        Depois
-                      </span>
-                    </div>
+                <figure
+                  className={reversed ? "lg:order-1" : "lg:order-2"}
+                >
+                  <div className="relative aspect-[5/4] overflow-hidden rounded-xl">
+                    <Image
+                      src={treatment.image}
+                      alt={`Imagem ilustrativa relacionada a ${treatment.name}`}
+                      sizes="(min-width: 1024px) 560px, 100vw"
+                      className="h-full w-full image-zoom object-cover"
+                      loading="lazy"
+                    />
                   </div>
                   <figcaption className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                    Comparativo ilustrativo horizontal — será substituído por
-                    casos autorizados.
+                    Imagem ilustrativa relacionada a {treatment.name.toLowerCase()}.
                   </figcaption>
                 </figure>
               </article>
