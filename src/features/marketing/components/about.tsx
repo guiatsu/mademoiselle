@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import professionalImage from "@/features/marketing/assets/professional.jpg";
 
 export function About() {
@@ -54,9 +55,17 @@ export function About() {
               </dd>
             </div>
           </dl>
-          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
-            Informações sobre a equipe serão disponibilizadas em breve.
-          </p>
+          <a
+            href="#contato"
+            className="group mt-8 inline-flex min-h-11 items-center gap-2 border-b border-champagne/70 pb-1 text-[0.72rem] tracking-[0.14em] text-foreground uppercase transition-colors duration-200 hover:text-taupe-deep"
+          >
+            Agende sua avaliação
+            <ArrowUpRight
+              className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              strokeWidth={1.5}
+              aria-hidden="true"
+            />
+          </a>
         </div>
       </div>
     </section>
