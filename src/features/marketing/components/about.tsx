@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-const professionalImage = "https://media.anonyig.com/get?__sig=rMLxqS9h2EHepCbYEvvFKQ&__expires=1797530697&g=DeFfHc_QxSQH&uri=https%3A%2F%2Fscontent-dfw5-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F588430378_18067910414530007_8512578714493672483_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D101%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DMzc3NTkwMTQ0MzUyMjY1MTAyOQ%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3D58cdad%26efg%3DeyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI5MC5zZHIucmVndWxhcl9waG90by5DMy5CMSJ9%26_nc_ohc%3D0KNBHd8n3WkQ7kNvwGwNkXF%26_nc_oc%3DAdp92Jn8JGf1jYgFLDuvCI1NiEMckagMXOrda--XgzNCCyqauHvmmZiIWSnBH_oxFq0%26_nc_zt%3D23%26_nc_ht%3Dscontent-dfw5-1.cdninstagram.com%26_nc_gid%3DSeE_frumHOiuOXv1xQu-KA%26_nc_ss%3D7230f%26_nc_ct%3DFQQlFBUKLDwVCBUCJQQAAAA%26oh%3D00_AQUmGKSZ0F7I14V4vBzgUPXWRlNpDoUwLXeZ6InlB86Qug%26oe%3D6B29BDE9&filename=588430378_18067910414530007_8512578714493672483_n..jpg";
+const professionalImage = "https://media.anonyig.com/get?__sig=gyxASsIbIbTx42VWhFl3qQ&__expires=1797530696&g=t2Q5OKXbN6Ir&uri=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-19%2F559933536_18061846553530007_4640850416545388677_n.jpg%3F_nc_cat%3D102%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DGGDoXyGXjs9bJytAAIVY6ZXdnGdAbmNDAQAB0j-ccb7-5%26ccb%3D7-5%26_nc_sid%3D669407%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%253D%253D%26_nc_ohc%3DZeaozqcHpbEQ7kNvwHLUzWO%26_nc_oc%3DAdr4fWf5kZasK0K9ufYumnN3OqgvJRj5mfy8Qct_E56FJarO9B-cTQnlmnPTfBljO9ML2CNc2BdS-I4cpwNrc46X%26_nc_zt%3D24%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26_nc_gid%3DHWYAu5_NASZN6gMBIQdIJw%26_nc_ss%3D7339b%26_nc_ct%3DFQQ1Ciw8FQIVAgAAAA%26oh%3D00_AQUUymM__km1xZPCZDcT_dcEh9YzKy012StMJ5FVk_BlfQ%26oe%3D6B29DE5C&filename=559933536_18061846553530007_4640850416545388677_n..jpg";
 
 export function About() {
   return (
@@ -12,7 +12,7 @@ export function About() {
               <Image
                 src={professionalImage}
                 sizes="(min-width: 1024px) 500px, 100vw"
-                alt="Retrato publicado no perfil da clínica Mademoiselle"
+                alt="Retrato usado como foto de perfil da clínica Mademoiselle"
                 width={1008}
                 height={1264}
                 loading="lazy"
