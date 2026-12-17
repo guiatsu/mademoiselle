@@ -42,7 +42,10 @@ export function Catalog() {
                 key={treatment.name}
                 className="grid gap-8 border-t border-border py-10 first:border-t-0 first:pt-0 lg:grid-cols-2 lg:items-center lg:gap-16 lg:py-14"
               >
-                <div className={reversed ? "lg:order-2" : "lg:order-1"}>
+                <div
+                  data-reveal="rise"
+                  className={reversed ? "lg:order-2" : "lg:order-1"}
+                >
                   <h3 className="max-w-lg font-display text-3xl leading-tight font-light text-foreground sm:text-4xl">
                     {treatment.name}
                   </h3>
@@ -61,6 +64,7 @@ export function Catalog() {
                 </div>
 
                 <figure
+                  data-reveal="image"
                   className={reversed ? "lg:order-1" : "lg:order-2"}
                 >
                   <div className="relative aspect-[5/4] overflow-hidden rounded-xl">
