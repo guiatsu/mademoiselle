@@ -97,6 +97,7 @@ export function Catalog() {
                 >
                   <div className="relative aspect-[5/4] overflow-hidden rounded-xl">
                     <Image
+                      fill
                       src={image?.src ?? treatment.image}
                       alt={image?.alt ?? treatment.alt}
                       sizes="(min-width: 1024px) 560px, 100vw"
