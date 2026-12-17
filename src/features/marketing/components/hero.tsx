@@ -9,7 +9,10 @@ export function Hero() {
       className="overflow-hidden border-b border-border/70 bg-background"
     >
       <div className="mx-auto grid max-w-[90rem] lg:min-h-[min(48rem,calc(100svh-5rem))] lg:grid-cols-[0.88fr_1.12fr]">
-        <div className="relative z-10 flex flex-col justify-center px-6 py-16 sm:px-10 lg:py-20 xl:px-16">
+        <div
+          data-reveal="rise"
+          className="relative z-10 flex flex-col justify-center px-6 py-16 sm:px-10 lg:py-20 xl:px-16"
+        >
           <h1 className="max-w-[12ch] font-display text-[clamp(3.25rem,6.4vw,6rem)] leading-[0.94] font-light tracking-[-0.025em] text-foreground">
             Cuidado, tecnologia e beleza{" "}
             <span className="italic text-taupe-deep">em harmonia.</span>
@@ -39,7 +42,10 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative min-h-[420px] sm:min-h-[540px] lg:min-h-full">
+        <div
+          data-reveal="image"
+          className="relative min-h-[420px] sm:min-h-[540px] lg:min-h-full"
+        >
           <Image
             src={heroImage}
             preload
