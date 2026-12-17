@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-const professionalImage = "https://media.anonyig.com/get?__sig=gyxASsIbIbTx42VWhFl3qQ&__expires=1797530696&g=t2Q5OKXbN6Ir&uri=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-19%2F559933536_18061846553530007_4640850416545388677_n.jpg%3F_nc_cat%3D102%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DGGDoXyGXjs9bJytAAIVY6ZXdnGdAbmNDAQAB0j-ccb7-5%26ccb%3D7-5%26_nc_sid%3D669407%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NjguQzMifQ%253D%253D%26_nc_ohc%3DZeaozqcHpbEQ7kNvwHLUzWO%26_nc_oc%3DAdr4fWf5kZasK0K9ufYumnN3OqgvJRj5mfy8Qct_E56FJarO9B-cTQnlmnPTfBljO9ML2CNc2BdS-I4cpwNrc46X%26_nc_zt%3D24%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26_nc_gid%3DHWYAu5_NASZN6gMBIQdIJw%26_nc_ss%3D7339b%26_nc_ct%3DFQQ1Ciw8FQIVAgAAAA%26oh%3D00_AQUUymM__km1xZPCZDcT_dcEh9YzKy012StMJ5FVk_BlfQ%26oe%3D6B29DE5C&filename=559933536_18061846553530007_4640850416545388677_n..jpg";
+import professionalImage from "@/features/marketing/assets/professional.webp";
 
 export function About() {
   return (
@@ -12,11 +12,10 @@ export function About() {
               <Image
                 src={professionalImage}
                 sizes="(min-width: 1024px) 500px, 100vw"
-                alt="Retrato usado como foto de perfil da clínica Mademoiselle"
+                alt="Retrato da profissional da clínica Mademoiselle"
                 width={1008}
                 height={1264}
                 loading="lazy"
-                unoptimized
                 className="h-[420px] w-full image-zoom object-cover sm:h-[560px]"
               />
             </div>
