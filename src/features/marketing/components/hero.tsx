@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowDownRight } from "lucide-react";
-const heroImage = "https://images.unsplash.com/photo-1745327883290-1e9c6447b938?auto=format&fit=crop&w=1800&q=85";
+import heroImage from "@/features/marketing/assets/hero.jpg";
 
 export function Hero() {
   return (
@@ -51,7 +51,7 @@ export function Hero() {
             preload
             fill
             sizes="(min-width: 1024px) 58vw, 100vw"
-            alt="Sala de atendimento em spa preparada para uma sessão"
+            alt="Paciente em ambiente de clínica de estética com iluminação suave"
             className="object-cover object-[58%_center]"
           />
           <div
