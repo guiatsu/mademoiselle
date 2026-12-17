@@ -39,7 +39,7 @@ export function SiteFooter() {
               href={CONTACT.instagramHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 underline underline-offset-4"
+              className="mt-3 inline-flex items-center gap-2 underline underline-offset-4"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -53,9 +53,24 @@ export function SiteFooter() {
           </div>
           <div>
             <h2 className="text-sm">Atendimento</h2>
-            <p className="mt-3 text-sm text-muted-foreground">
-              Horários serão divulgados em breve.
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
+              Consulte a disponibilidade de horários pelo WhatsApp.
             </p>
+            <a
+              href={CONTACT.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-2 text-sm text-foreground underline underline-offset-4 transition-colors hover:text-taupe-deep"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                className="size-4 fill-current"
+                aria-hidden="true"
+              >
+                <path d={siWhatsapp.path} />
+              </svg>
+              Consultar horários
+            </a>
           </div>
         </div>
         <div className="my-10 hairline" />
